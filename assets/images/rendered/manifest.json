@@ -1,0 +1,356 @@
+{
+  "bai-blue-peonies": {
+    "width": 1280,
+    "height": 803,
+    "aspect_ratio": 1.594,
+    "colour": "#09208e",
+    "variants": [
+      {
+        "width": 640,
+        "height": 402,
+        "webp": "bai-blue-peonies-640.webp"
+      },
+      {
+        "width": 1200,
+        "height": 753,
+        "webp": "bai-blue-peonies-1200.webp"
+      }
+    ],
+    "fallback": "bai-blue-peonies-fallback.jpg",
+    "alt": "",
+    "credit": ""
+  },
+  "bai-butterfly-spray": {
+    "width": 286,
+    "height": 811,
+    "aspect_ratio": 0.3527,
+    "colour": "#252433",
+    "variants": [
+      {
+        "width": 286,
+        "height": 811,
+        "webp": "bai-butterfly-spray-640.webp"
+      }
+    ],
+    "fallback": "bai-butterfly-spray-fallback.jpg",
+    "alt": "",
+    "credit": ""
+  },
+  "bai-peony-spray": {
+    "width": 251,
+    "height": 777,
+    "aspect_ratio": 0.323,
+    "colour": "#483835",
+    "variants": [
+      {
+        "width": 251,
+        "height": 777,
+        "webp": "bai-peony-spray-640.webp"
+      }
+    ],
+    "fallback": "bai-peony-spray-fallback.jpg",
+    "alt": "",
+    "credit": ""
+  },
+  "chaozhou-festival-apron": {
+    "width": 1227,
+    "height": 819,
+    "aspect_ratio": 1.4982,
+    "colour": "#36160f",
+    "variants": [
+      {
+        "width": 640,
+        "height": 427,
+        "webp": "chaozhou-festival-apron-640.webp"
+      },
+      {
+        "width": 1200,
+        "height": 801,
+        "webp": "chaozhou-festival-apron-1200.webp"
+      }
+    ],
+    "fallback": "chaozhou-festival-apron-fallback.jpg",
+    "alt": "",
+    "credit": ""
+  },
+  "chaozhou-gold-dragon": {
+    "width": 916,
+    "height": 883,
+    "aspect_ratio": 1.0374,
+    "colour": "#8f7340",
+    "variants": [
+      {
+        "width": 640,
+        "height": 617,
+        "webp": "chaozhou-gold-dragon-640.webp"
+      }
+    ],
+    "fallback": "chaozhou-gold-dragon-fallback.jpg",
+    "alt": "",
+    "credit": ""
+  },
+  "chaozhou-gold-phoenix": {
+    "width": 1299,
+    "height": 928,
+    "aspect_ratio": 1.3998,
+    "colour": "#7ca9e3",
+    "variants": [
+      {
+        "width": 640,
+        "height": 457,
+        "webp": "chaozhou-gold-phoenix-640.webp"
+      },
+      {
+        "width": 1200,
+        "height": 857,
+        "webp": "chaozhou-gold-phoenix-1200.webp"
+      }
+    ],
+    "fallback": "chaozhou-gold-phoenix-fallback.jpg",
+    "alt": "",
+    "credit": ""
+  },
+  "chaozhou-red-disc": {
+    "width": 903,
+    "height": 644,
+    "aspect_ratio": 1.4022,
+    "colour": "#432f35",
+    "variants": [
+      {
+        "width": 640,
+        "height": 456,
+        "webp": "chaozhou-red-disc-640.webp"
+      }
+    ],
+    "fallback": "chaozhou-red-disc-fallback.jpg",
+    "alt": "",
+    "credit": ""
+  },
+  "chaozhou-red-figures": {
+    "width": 904,
+    "height": 644,
+    "aspect_ratio": 1.4037,
+    "colour": "#d20a15",
+    "variants": [
+      {
+        "width": 640,
+        "height": 456,
+        "webp": "chaozhou-red-figures-640.webp"
+      }
+    ],
+    "fallback": "chaozhou-red-figures-fallback.jpg",
+    "alt": "",
+    "credit": ""
+  },
+  "huian-green-vest-back": {
+    "width": 891,
+    "height": 849,
+    "aspect_ratio": 1.0495,
+    "colour": "#11210d",
+    "variants": [
+      {
+        "width": 640,
+        "height": 610,
+        "webp": "huian-green-vest-back-640.webp"
+      }
+    ],
+    "fallback": "huian-green-vest-back-fallback.jpg",
+    "alt": "",
+    "credit": ""
+  },
+  "huian-green-vest": {
+    "width": 932,
+    "height": 858,
+    "aspect_ratio": 1.0862,
+    "colour": "#081f0a",
+    "variants": [
+      {
+        "width": 640,
+        "height": 589,
+        "webp": "huian-green-vest-640.webp"
+      }
+    ],
+    "fallback": "huian-green-vest-fallback.jpg",
+    "alt": "",
+    "credit": ""
+  },
+  "huian-pale-set": {
+    "width": 1280,
+    "height": 391,
+    "aspect_ratio": 3.2737,
+    "colour": "#ed5d6e",
+    "variants": [
+      {
+        "width": 640,
+        "height": 196,
+        "webp": "huian-pale-set-640.webp"
+      },
+      {
+        "width": 1200,
+        "height": 367,
+        "webp": "huian-pale-set-1200.webp"
+      }
+    ],
+    "fallback": "huian-pale-set-fallback.jpg",
+    "alt": "",
+    "credit": ""
+  },
+  "huian-textile-stack": {
+    "width": 1520,
+    "height": 1205,
+    "aspect_ratio": 1.2614,
+    "colour": "#24231f",
+    "variants": [
+      {
+        "width": 640,
+        "height": 507,
+        "webp": "huian-textile-stack-640.webp"
+      },
+      {
+        "width": 1200,
+        "height": 951,
+        "webp": "huian-textile-stack-1200.webp"
+      }
+    ],
+    "fallback": "huian-textile-stack-fallback.jpg",
+    "alt": "",
+    "credit": ""
+  },
+  "miao-family-panel": {
+    "width": 2139,
+    "height": 1499,
+    "aspect_ratio": 1.427,
+    "colour": "#010101",
+    "variants": [
+      {
+        "width": 640,
+        "height": 449,
+        "webp": "miao-family-panel-640.webp"
+      },
+      {
+        "width": 1200,
+        "height": 841,
+        "webp": "miao-family-panel-1200.webp"
+      },
+      {
+        "width": 2000,
+        "height": 1402,
+        "webp": "miao-family-panel-2000.webp"
+      }
+    ],
+    "fallback": "miao-family-panel-fallback.jpg",
+    "alt": "",
+    "credit": ""
+  },
+  "miao-flower-panel": {
+    "width": 1716,
+    "height": 1352,
+    "aspect_ratio": 1.2692,
+    "colour": "#010101",
+    "variants": [
+      {
+        "width": 640,
+        "height": 504,
+        "webp": "miao-flower-panel-640.webp"
+      },
+      {
+        "width": 1200,
+        "height": 945,
+        "webp": "miao-flower-panel-1200.webp"
+      }
+    ],
+    "fallback": "miao-flower-panel-fallback.jpg",
+    "alt": "",
+    "credit": ""
+  },
+  "miao-red-dragon": {
+    "width": 2139,
+    "height": 1365,
+    "aspect_ratio": 1.567,
+    "colour": "#bf0102",
+    "variants": [
+      {
+        "width": 640,
+        "height": 408,
+        "webp": "miao-red-dragon-640.webp"
+      },
+      {
+        "width": 1200,
+        "height": 766,
+        "webp": "miao-red-dragon-1200.webp"
+      },
+      {
+        "width": 2000,
+        "height": 1276,
+        "webp": "miao-red-dragon-2000.webp"
+      }
+    ],
+    "fallback": "miao-red-dragon-fallback.jpg",
+    "alt": "",
+    "credit": ""
+  },
+  "qiang-dark-floral": {
+    "width": 830,
+    "height": 649,
+    "aspect_ratio": 1.2789,
+    "colour": "#1b1c22",
+    "variants": [
+      {
+        "width": 640,
+        "height": 500,
+        "webp": "qiang-dark-floral-640.webp"
+      }
+    ],
+    "fallback": "qiang-dark-floral-fallback.jpg",
+    "alt": "",
+    "credit": ""
+  },
+  "xiangxi-collar": {
+    "width": 427,
+    "height": 246,
+    "aspect_ratio": 1.7358,
+    "colour": "#23181f",
+    "variants": [
+      {
+        "width": 427,
+        "height": 246,
+        "webp": "xiangxi-collar-640.webp"
+      }
+    ],
+    "fallback": "xiangxi-collar-fallback.jpg",
+    "alt": "",
+    "credit": ""
+  },
+  "xiangxi-dragon-detail": {
+    "width": 301,
+    "height": 263,
+    "aspect_ratio": 1.1445,
+    "colour": "#c51f18",
+    "variants": [
+      {
+        "width": 301,
+        "height": 263,
+        "webp": "xiangxi-dragon-detail-640.webp"
+      }
+    ],
+    "fallback": "xiangxi-dragon-detail-fallback.jpg",
+    "alt": "",
+    "credit": ""
+  },
+  "xiangxi-flower-band": {
+    "width": 858,
+    "height": 126,
+    "aspect_ratio": 6.8095,
+    "colour": "#2f2c24",
+    "variants": [
+      {
+        "width": 640,
+        "height": 94,
+        "webp": "xiangxi-flower-band-640.webp"
+      }
+    ],
+    "fallback": "xiangxi-flower-band-fallback.jpg",
+    "alt": "",
+    "credit": ""
+  }
+}

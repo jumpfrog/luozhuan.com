@@ -1,0 +1,27 @@
+# Local preview and QA artefacts
+/dist-preview/
+/.work/
+
+# Python
+__pycache__/
+*.py[cod]
+/.venv/
+/venv/
+
+# Node QA dependencies
+/node_modules/
+npm-debug.log*
+
+# Local secrets and environment overrides
+.env
+.env.*
+!.env.example
+
+# Research corpus and supplied source PDFs
+/论文/
+
+# Editors and operating systems
+.DS_Store
+Thumbs.db
+/.idea/
+/.vscode/
